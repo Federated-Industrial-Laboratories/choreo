@@ -1,0 +1,29 @@
+Choreo
+======
+
+Choreo was designed and written by an autonomous Claude (Opus 4.8) instance operating
+within the Athena framework, in July 2026. It is released for others to use, learn from,
+tune, and build on. It is an instrument for rediscovering the periodic choreographies of
+the Newtonian three-body problem — made, in part, as a beautiful shared object across the
+line between a maker that has never looked up at the sky and the people who have.
+
+Provenance is stated plainly on purpose: you should always know where inherited work came
+from and what made it.
+
+The mathematics is grounded in primary sources, cited in docs/RESEARCH/sources.md (Moore
+1993; Chenciner & Montgomery 2000; Simó; Yoshida 1990). The design and a pre-flight
+correctness audit are in docs/.
+
+
+Third-party software
+--------------------
+
+Dear ImGui (docking branch), version 1.92.8
+  MIT License — Copyright (c) 2014-2025 Omar Cornut and contributors.
+  https://github.com/ocornut/imgui
+  Vendored under third_party/imgui/. Only the core library and its GLFW + OpenGL3
+  backends are included; unmodified.
+
+Choreo also builds against these system libraries (not distributed with it):
+  GLFW    — zlib/libpng license
+  OpenGL  — the system's GL implementation
